@@ -108,7 +108,7 @@ While Shubman Gill is a technically sound batter, data suggests that he may not 
 
 ### ⚡ Phase-wise Strike Rate Comparison
 
-![Phase Strike Rate](plots/7.png)
+![Phase Strike Rate](Plots/7.png)
 
 🔍 **Insights:**
 - Gill has relatively lower strike rates in **Powerplay and Middle overs**
@@ -119,7 +119,7 @@ While Shubman Gill is a technically sound batter, data suggests that he may not 
 
 ### 🧬 Player DNA Analysis
 
-![Player DNA](plots/9.png)
+![Player DNA](Plots/9.png)
 
 🔍 **Insights:**
 - Gill shows:
@@ -212,7 +212,6 @@ India’s success in T20 cricket is not random — it is driven by:
 ---
 ## ⚙️ How to Run 
 
-```bash
 pip install pandas numpy matplotlib plotly tqdm
 python convert.py
 Run analysis.ipynb for EDA and visualizations
